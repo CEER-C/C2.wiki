@@ -2,7 +2,7 @@
 ## Need Statement:
 Pick and place tin can machines are industrial machines used in factories for automated handling of tin cans. They are designed to pick up cans from one location and place them at a predefined location accurately and efficiently.
 ### 1.1 Questions and Answer
-                                                       Table 1: Questions and Answers
+                                              Table 1: Questions and Answers
 
 | Sl.No | Questions | Answer | Objective/Function/Constraint |
 | ----- | --------- | ------ | ----------------------------- |
@@ -18,7 +18,7 @@ Pick and place tin can machines are industrial machines used in factories for au
 | 10.   | What will the machine pick? | Empty soft drink can | Objective |
 | 11.   | What other features are expected? | It should indicate whether the machine is on or off, it must be able to sense the can and accordingly pick the can. | Function |
 ### 1.2 Basic Survey and Requirements
-                          Table 2: Observations from a literature survey
+                                              Table 2: Observations from a literature survey
 
 | Sl.No | Observations from Surveys | Requirements |
 | ----- | ------------------------- | ------------ |
@@ -31,7 +31,7 @@ Pick and place tin can machines are industrial machines used in factories for au
 ### 1.3 Identifying Client's Objectives
 *Step 1: Prepare a list of design objectives*
 
-                          Table 3: Objectives identified
+                                             Table 3: Objectives identified
 
 | Sl.No | Objectives |
 | ----- | ---------- |
@@ -47,7 +47,7 @@ Pick and place tin can machines are industrial machines used in factories for au
 
 *Step 1: Prepare a list of design constraints*
 
-                   Table 4: Identified Constraints
+                                            Table 4: Identified Constraints
 
 |Sl.No | Constraints |
 | ---- | ----------- |
@@ -64,13 +64,13 @@ Pick and place tin can machines are industrial machines used in factories for au
 
 *Step 1: Prepare a list of design functions*
 
-                    Table 5: Identified functions
+                                            Table 5: Identified functions
 
 | Sl.No | Functions |
 | ----- | --------- |
 | 1.    | Indicate that process has begun to the user. |
 | 2.    | Sense the tin on the path. |
-| 3.    | Sense the tin colour. |
+| 3.    | Sense the tin color. |
 | 4.    | Hold the tin. |
 | 5.    | Place the tin accordingly to predefined location. |
 
