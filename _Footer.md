@@ -1,4 +1,4 @@
-###1.4 Identify Constraints
+### 1.4 Identify Constraints
 
 *Step 1:Prepare a list of design constraints*
 
@@ -13,5 +13,5 @@
 | 5.   | Cost of the machine should not exceed Rs-7000 |
 
 #### Problem definition version 1.2:-
-* Design a user friendly ,semi-automatic and portable tin can pick and place machine which is able to do accurate placing using mechanical gripper. The body of the machine should be made up of acrylic sheet , the machine must not exceed the volume of 2 cubic ft, the machine must have a load capacity of 100 grams, the cost of the machine should not exceed Rs.7000 and weight of the machine should not exceed 5000 grams. * 
+*Design a user friendly ,semi-automatic and portable tin can pick and place machine which is able to do accurate placing using mechanical gripper. The body of the machine should be made up of acrylic sheet , the machine must not exceed the volume of 2 cubic ft, the machine must have a load capacity of 100 grams, the cost of the machine should not exceed Rs.7000 and weight of the machine should not exceed 5000 grams.* 
 
