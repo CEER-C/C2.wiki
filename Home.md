@@ -40,3 +40,5 @@ Pick and place tin can machines are industrial machines used in factories for au
 | 5.    | Machine should be able to lift an empty tin can. |
 #### Problem definition version 1.1:-
 *Design a user friendly, semi-automatic and portable tin can pick and place machine which is able to do accurate placing using mechanical gripper.*
+
+               
