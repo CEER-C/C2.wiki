@@ -4,7 +4,7 @@ Pick and place tin can machines are industrial machines used in factories for au
 ### 1.1 Questions and Answer
                                                        Table 1: Questions and Answers
 
-| SI.No | Questions | Answer | Objective/Function/Constraint |
+| Sl.No | Questions | Answer | Objective/Function/Constraint |
 | ----- | --------- | ------ | ----------------------------- |
 | 1.    | Should the machine be automatic or manual? | The Machine should be semi-automatic. | Objective |
 | 2.    | Machine should be fixed or portable? | The Machine should be portable. | Objective |
@@ -20,18 +20,20 @@ Pick and place tin can machines are industrial machines used in factories for au
 ### 1.2 Basic Survey and Requirements
                           Table 2: Observations from a literature survey
 
-| SI.No | Observations from Surveys | Requirements |
+| Sl.No | Observations from Surveys | Requirements |
 | ----- | ------------------------- | ------------ |
 | 1.    | Weight of machine | It should be easy to carry and transportable. |
 | 2.    | No. of operations | The machine should work fine for at least 8 to 10 attempts. |
 | 3.    | Cost | Machine should be built with minimum budget. |
 | 4.    | No. of tin can to be picked | Machine should be able to lift one tin can at a time and place it at a predefined location and then go for the next tin can. |
 | 5.    | Materials to be used | Materials used to build the machine must be of light weight. |
+
 ### 1.3 Identifying Client's Objectives
 *Step 1: Prepare a list of design objectives*
+
                           Table 3: Objectives identified
 
-| SI.No | Objectives |
+| Sl.No | Objectives |
 | ----- | ---------- |
 | 1.    | Machine should be Semi-automatic. |
 | 2.    | Machine should be portable. |
@@ -74,7 +76,7 @@ Pick and place tin can machines are industrial machines used in factories for au
 
 #### Problem definition version 1.3:-
 
-*Design a user friendly ,semi-automatic and portable tin pick and place machine which is able to do accurate placing using mechanical gripper. The body of the machine should be made up of acrylic sheet , the machine must not exceed the volume of 2 cubic ft, the machine must have a load capacity of 100 grams, the cost of the machine should not exceed Rs.7000 and weight of the machine should not exceed 5000 grams. The machine should be able to pick an empty tin,it should indicate whether the machine is on or off and it must be able to sense the can and place accordingly.*
+*Design a user friendly ,semi-automatic and portable tin pick and place machine which is able to do accurate placing using mechanical gripper. The body of the machine should be made up of acrylic sheet , the machine must not exceed the volume of 2 cubic ft, the machine must have a load capacity of 100 grams, the cost of the machine should not exceed Rs.7000 and weight of the machine should not exceed 5000 grams. The machine should be able to pick an empty tin ,it should indicate whether the machine is on or off and it must be able to sense the can and place accordingly.*
  
 
 
