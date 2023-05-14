@@ -1,4 +1,4 @@
-# # 1. Problem Definition
+ # 1. Problem Definition
 ## Need Statement:
 Pick and place tin can machines are industrial machines used in factories for automated handling of tin cans. They are designed to pick up cans from one location and place them at a predefined location accurately and efficiently.
 ### 1.1 Questions and Answer
