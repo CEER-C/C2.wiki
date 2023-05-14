@@ -16,7 +16,7 @@ Pick and place tin can machines are industrial machines used in factories for au
 | 8.    | What should be the load capacity of the machine? | Load capacity is 100-200 grams. | Constraint |
 | 9.    | What should be the weight of the machine? | Less than 5000 grams. | Constraint |
 | 10.   | What will the machine pick? | Empty soft drink can | Objective |
-| 11.   | What other features are expected? | It should indicate whether the machine is on or off, it must be able to sense the tin and accordingly pick the can. | Function |
+| 11.   | What other features are expected? | It should indicate whether the machine is on or off, it must be able to sense the tin can and accordingly pick the can. | Function |
 ### 1.2 Basic Survey and Requirements
                                               Table 2: Observations from a literature survey
 
@@ -39,9 +39,9 @@ Pick and place tin can machines are industrial machines used in factories for au
 | 2.    | Machine should be portable. |
 | 3.    | Machine should be user-friendly. |
 | 4.    | Mechanical gripper should be used. |
-| 5.    | Machine should be able to lift an empty tin. |
+| 5.    | Machine should be able to lift an empty tin can. |
 #### Problem definition version 1.1:-
-*Design a user friendly, semi-automatic and portable tin pick and place machine which is able to do accurate placing using mechanical gripper.*
+*Design a user friendly, semi-automatic and portable tin cans pick and place machine which is able to do accurate placing using mechanical gripper.*
 
 ### 1.4 Identify Constraints
 
@@ -58,7 +58,7 @@ Pick and place tin can machines are industrial machines used in factories for au
 | 5.   | Cost of the machine should not exceed Rs-7000 |
 
 #### Problem definition version 1.2:-
-*Design a user friendly ,semi-automatic and portable tin pick and place machine which is able to do accurate placing using mechanical gripper. The body of the machine should be made up of acrylic sheet , the machine must not exceed the volume of 8 cubic ft, the machine must have a load capacity of 100 grams, the cost of the machine should not exceed Rs.7000 and weight of the machine should not exceed 5000 grams.* 
+*Design a user friendly ,semi-automatic and portable tin can pick and place machine which is able to do accurate placing using mechanical gripper. The body of the machine should be made up of acrylic sheet , the machine must not exceed the volume of 8 cubic ft, the machine must have a load capacity of 100 grams, the cost of the machine should not exceed Rs.7000 and weight of the machine should not exceed 5000 grams.* 
 
 ### 1.5 Establish Functions
 
@@ -69,14 +69,14 @@ Pick and place tin can machines are industrial machines used in factories for au
 | Sl.No | Functions |
 | ----- | --------- |
 | 1.    | Indicate that process has begun to the user. |
-| 2.    | Sense the tin on the path. |
+| 2.    | Sense the tin can on the path. |
 | 3.    | Sense the tin color. |
-| 4.    | Hold the tin. |
-| 5.    | Place the tin accordingly to predefined location. |
+| 4.    | Hold the tin can. |
+| 5.    | Place the tin can accordingly to predefined location. |
 
 #### Problem definition version 1.3:-
 
-*Design a user friendly ,semi-automatic and portable tin pick and place machine which is able to do accurate placing using mechanical gripper. The body of the machine should be made up of acrylic sheet , the machine must not exceed the volume of 8 cubic ft, the machine must have a load capacity of 100 grams, the cost of the machine should not exceed Rs.7000 and weight of the machine should not exceed 5000 grams. The machine should be able to pick an empty tin ,it should indicate whether the machine is on or off and it must be able to sense the can and place accordingly.*
+*Design a user friendly ,semi-automatic and portable tin can pick and place machine which is able to do accurate placing using mechanical gripper. The body of the machine should be made up of acrylic sheet , the machine must not exceed the volume of 8 cubic ft, the machine must have a load capacity of 100 grams, the cost of the machine should not exceed Rs.7000 and weight of the machine should not exceed 5000 grams. The machine should be able to pick an empty tin can ,it should indicate whether the machine is on or off and it must be able to sense the tin and place accordingly.*
  
 
 
